@@ -1,0 +1,8 @@
+Variable,Bandwidth (neighbours),% of n,Critical t,Scale
+Intercept,21,2.3,3.54,Local
+% homes with 4+ bedrooms,337,36.3,2.55,Broad
+% flats,140,15.1,2.86,Regional
+% built 1919–1939,188,20.2,2.79,Regional
+% social rented,928,99.9,2.0,Global
+Equivalised net household income (£000s),63,6.8,3.16,Local
+% residents aged 65+,928,99.9,2.02,Global

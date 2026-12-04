@@ -1,0 +1,13 @@
+,Mean,SD,Min,Max
+Median gas use (kWh per meter),10120.2,2042.87,4421.82,23455.12
+% detached homes,23.12,18.24,0.06,81.56
+% flats,21.05,20.7,0.19,99.21
+% homes with 4+ bedrooms,21.27,11.19,0.34,66.93
+% built before 1919,19.96,19.45,0.0,96.86
+% built 1919–1939,15.37,16.05,0.0,98.77
+% social rented,17.04,12.03,0.56,72.59
+% private rented,19.93,10.75,3.61,78.8
+Mean household size,2.37,0.26,1.49,4.11
+% residents aged 65+,18.96,7.06,0.85,52.88
+Equivalised net household income (£000s),37.87,7.52,20.79,107.58
+Rural (1 = yes),0.16,0.37,0.0,1.0
